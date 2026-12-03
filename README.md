@@ -1,4 +1,4 @@
-# Lab 6 · Búsqueda con ElasticSearch
+# Búsqueda con ElasticSearch
 
 Notebook: `06elastic_search.ipynb`
 
