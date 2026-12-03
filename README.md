@@ -1,6 +1,6 @@
-# Lab 6 · Introducción a ElasticSearch
+# Lab 6 · Búsqueda con ElasticSearch
 
-Notebook: `06elastic_intro.ipynb`
+Notebook: `06elastic_search.ipynb`
 
 ## Objetivo
 Aprender los fundamentos de **ElasticSearch** (indexar documentos y hacer consultas desde Python) y comparar su búsqueda con el modelo booleano del Lab 2 usando Cranfield.
